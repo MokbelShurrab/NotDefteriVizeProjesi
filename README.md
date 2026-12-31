@@ -17,6 +17,9 @@ cmake --build build
 ctest --test-dir build --output-on-failure
 ```
 
+Programı aç. 7 ye bas. Sonra 5 deyip 202612345 yaz. Ayşe nin karnesi gelir.
+
+
 windows:
 
 ```
