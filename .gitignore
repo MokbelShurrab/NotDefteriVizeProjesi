@@ -1,0 +1,6 @@
+build/
+build-gpp/
+build-msvc/
+build-asan/
+.vs/
+out/
